@@ -72,9 +72,8 @@ Dropbox is a file hosting service operated by the American company Dropbox, Inc.
 
 Everything profiled for Dropbox is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/dropbox/](https://apis.io/providers/dropbox/)** — or go straight to one of the APIs or properties below.
 
-### APIs (32)
+### APIs (43)
 
-- [Dropbox Account API](https://apis.io/apis/dropbox/dropbox-account-api/) — The Account API from Dropbox — 4 operation(s) for account.
 - [Dropbox Auth API](https://apis.io/apis/dropbox/dropbox-auth-api/) — The Auth API from Dropbox — 2 operation(s) for auth.
 - [Dropbox Check API](https://apis.io/apis/dropbox/dropbox-check-api/) — The Check API from Dropbox — 2 operation(s) for check.
 - [Dropbox Contacts API](https://apis.io/apis/dropbox/dropbox-contacts-api/) — The Contacts API from Dropbox — 2 operation(s) for contacts.
@@ -84,7 +83,6 @@ Everything profiled for Dropbox is published on APIs.io rather than in this repo
 - [Dropbox Files API](https://apis.io/apis/dropbox/dropbox-files-api/) — This namespace contains endpoints and data types for basic file operations.
 - [Dropbox Report API](https://apis.io/apis/dropbox/dropbox-report-api/) — _md__OpenApi::TAG::REPORT::DESCRIPTION
 - [Dropbox Sharing API](https://apis.io/apis/dropbox/dropbox-sharing-api/) — This namespace contains endpoints and data types for creating and managing shared links and shared folders.
-- [Dropbox Team API](https://apis.io/apis/dropbox/dropbox-team-api/) — The Team API from Dropbox — 12 operation(s) for team.
 - [Dropbox Team > Devices API](https://apis.io/apis/dropbox/dropbox-team-devices-api/) — The Team > Devices API from Dropbox — 4 operation(s) for team > devices.
 - [Dropbox Team > Groups API](https://apis.io/apis/dropbox/dropbox-team-groups-api/) — The Team > Groups API from Dropbox — 12 operation(s) for team > groups.
 - [Dropbox Team > Legal_holds API](https://apis.io/apis/dropbox/dropbox-team-legal-holds-api/) — The Team > Legal_holds API from Dropbox — 7 operation(s) for team > legal_holds.
@@ -98,7 +96,6 @@ Everything profiled for Dropbox is published on APIs.io rather than in this repo
 - [Dropbox Template API](https://apis.io/apis/dropbox/dropbox-template-api/) — _md__OpenApi::TAG::TEMPLATE::DESCRIPTION
 - [Dropbox Users API](https://apis.io/apis/dropbox/dropbox-users-api/) — This namespace contains endpoints and data types for user management.
 - [Dropbox Callbacks and Events API](https://apis.io/apis/dropbox/dropbox-callbacks-and-events-api/) — The Callbacks and Events API from Dropbox — 0 operation(s) for callbacks and events.
-- [Dropbox API Reference API](https://apis.io/apis/dropbox/dropbox-api-reference-api/) — The API Reference API from Dropbox — 0 operation(s) for api reference.
 - [Dropbox API App API](https://apis.io/apis/dropbox/dropbox-apiapp-api/) — The apiApp API from Dropbox — 3 operation(s) for apiapp.
 - [Dropbox Bulk Send Job API](https://apis.io/apis/dropbox/dropbox-bulksendjob-api/) — The bulkSendJob API from Dropbox — 2 operation(s) for bulksendjob.
 - [Dropbox Document API](https://apis.io/apis/dropbox/dropbox-document-api/) — The document API from Dropbox — 1 operation(s) for document.
@@ -106,10 +103,30 @@ Everything profiled for Dropbox is published on APIs.io rather than in this repo
 - [Dropbox Fax Line API](https://apis.io/apis/dropbox/dropbox-faxline-api/) — The faxLine API from Dropbox — 6 operation(s) for faxline.
 - [Dropbox Signature Request API](https://apis.io/apis/dropbox/dropbox-signaturerequest-api/) — The signatureRequest API from Dropbox — 20 operation(s) for signaturerequest.
 - [Dropbox Unclaimed Draft API](https://apis.io/apis/dropbox/dropbox-unclaimeddraft-api/) — The unclaimedDraft API from Dropbox — 4 operation(s) for unclaimeddraft.
+- [Dropbox Auth Deprecated API](https://apis.io/apis/dropbox/dropbox-authdeprecated-api/) — The authDeprecated API from Dropbox, for authdeprecated.
+- [Dropbox File Properties API](https://apis.io/apis/dropbox/dropbox-fileproperties-api/) — This namespace contains helpers for property and template metadata endpoints. These endpoints enable you to tag arbitrary key/value data to Dropbox files.…
+- [Dropbox File Properties Team API](https://apis.io/apis/dropbox/dropbox-filepropertiesteam-api/) — The filePropertiesTeam API from Dropbox, for filepropertiesteam.
+- [Dropbox File Requests API](https://apis.io/apis/dropbox/dropbox-filerequests-api/) — This namespace contains endpoints and data types for file request operations.
+- [Dropbox Files Deprecated API](https://apis.io/apis/dropbox/dropbox-filesdeprecated-api/) — The filesDeprecated API from Dropbox, for filesdeprecated.
+- [Dropbox OpenID API](https://apis.io/apis/dropbox/dropbox-openid-api/) — The openid API from Dropbox, for openid.
+- [Dropbox Paper API](https://apis.io/apis/dropbox/dropbox-paper-api/) — This namespace contains endpoints and data types for managing docs and folders in Dropbox Paper. New Paper users will see docs they create in their…
+- [Dropbox Paper Deprecated API](https://apis.io/apis/dropbox/dropbox-paperdeprecated-api/) — The paperDeprecated API from Dropbox, for paperdeprecated.
+- [Dropbox Sharing Deprecated API](https://apis.io/apis/dropbox/dropbox-sharingdeprecated-api/) — The sharingDeprecated API from Dropbox, for sharingdeprecated.
+- [Dropbox Team Log Team API](https://apis.io/apis/dropbox/dropbox-teamlogteam-api/) — The teamLogTeam API from Dropbox, for teamlogteam.
+- [Dropbox Team Team API](https://apis.io/apis/dropbox/dropbox-teamteam-api/) — The teamTeam API from Dropbox, for teamteam.
+- [Dropbox Team Team Deprecated API](https://apis.io/apis/dropbox/dropbox-teamteamdeprecated-api/) — The teamTeamDeprecated API from Dropbox, for teamteamdeprecated.
+- [Dropbox Account API](https://apis.io/apis/dropbox/dropbox-account-api/) — The Account API from Dropbox, for account.
+- [Dropbox Team API](https://apis.io/apis/dropbox/dropbox-team-api/) — The Team API from Dropbox, for team.
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Dropbox Webhooks](https://apis.io/asyncapis/dropbox/dropbox-webhooks/)
 
 #### Agentic access (1)
 
@@ -117,10 +134,16 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Dropbox Agentic Access](https://apis.io/agentic-access/dropbox/dropbox-agentic-access/)
 
-#### JSON Schema (175)
+#### JSON Schema (226)
 
 The data models the API reads and writes.
 
+- [AccountCreateRequest](https://apis.io/schemas/dropbox/dropbox-account-create-request/)
+- [AccountCreateResponse](https://apis.io/schemas/dropbox/dropbox-account-create-response/)
+- [AccountGetResponse](https://apis.io/schemas/dropbox/dropbox-account-get-response/)
+- [AccountUpdateRequest](https://apis.io/schemas/dropbox/dropbox-account-update-request/)
+- [AccountVerifyRequest](https://apis.io/schemas/dropbox/dropbox-account-verify-request/)
+- [AccountVerifyResponse](https://apis.io/schemas/dropbox/dropbox-account-verify-response/)
 - [AccountCreateRequest](https://apis.io/schemas/dropbox/dropbox-accountcreaterequest/)
 - [AccountCreateResponse](https://apis.io/schemas/dropbox/dropbox-accountcreateresponse/)
 - [AccountGetResponse](https://apis.io/schemas/dropbox/dropbox-accountgetresponse/)
@@ -130,29 +153,29 @@ The data models the API reads and writes.
 - [AccountVerifyRequest](https://apis.io/schemas/dropbox/dropbox-accountverifyrequest/)
 - [AccountVerifyResponse](https://apis.io/schemas/dropbox/dropbox-accountverifyresponse/)
 - [AccountVerifyResponseAccount](https://apis.io/schemas/dropbox/dropbox-accountverifyresponseaccount/)
+- [ApiAppCreateRequest](https://apis.io/schemas/dropbox/dropbox-api-app-create-request/)
+- [ApiAppGetResponse](https://apis.io/schemas/dropbox/dropbox-api-app-get-response/)
+- [ApiAppListResponse](https://apis.io/schemas/dropbox/dropbox-api-app-list-response/)
+- [ApiAppUpdateRequest](https://apis.io/schemas/dropbox/dropbox-api-app-update-request/)
 - [ApiAppCreateRequest](https://apis.io/schemas/dropbox/dropbox-apiappcreaterequest/)
 - [ApiAppGetResponse](https://apis.io/schemas/dropbox/dropbox-apiappgetresponse/)
 - [ApiAppListResponse](https://apis.io/schemas/dropbox/dropbox-apiapplistresponse/)
 - [ApiAppResponse](https://apis.io/schemas/dropbox/dropbox-apiappresponse/)
 - [ApiAppResponseOAuth](https://apis.io/schemas/dropbox/dropbox-apiappresponseoauth/)
 - [ApiAppResponseOptions](https://apis.io/schemas/dropbox/dropbox-apiappresponseoptions/)
-- [ApiAppResponseOwnerAccount](https://apis.io/schemas/dropbox/dropbox-apiappresponseowneraccount/)
-- [ApiAppResponseWhiteLabelingOptions](https://apis.io/schemas/dropbox/dropbox-apiappresponsewhitelabelingoptions/)
-- [ApiAppUpdateRequest](https://apis.io/schemas/dropbox/dropbox-apiappupdaterequest/)
-- [BulkSendJobGetResponse](https://apis.io/schemas/dropbox/dropbox-bulksendjobgetresponse/)
-- [BulkSendJobGetResponseSignatureRequests](https://apis.io/schemas/dropbox/dropbox-bulksendjobgetresponsesignaturerequests/)
-- [BulkSendJobListResponse](https://apis.io/schemas/dropbox/dropbox-bulksendjoblistresponse/)
-- [BulkSendJobResponse](https://apis.io/schemas/dropbox/dropbox-bulksendjobresponse/)
-- [BulkSendJobSendResponse](https://apis.io/schemas/dropbox/dropbox-bulksendjobsendresponse/)
-- [EmbeddedEditUrlRequest](https://apis.io/schemas/dropbox/dropbox-embeddedediturlrequest/)
-- [EmbeddedEditUrlResponse](https://apis.io/schemas/dropbox/dropbox-embeddedediturlresponse/)
-- …and 150 more published on APIs.io
+- …and 201 more published on APIs.io
 
 #### JSON Structure (1)
 
 Data models expressed in JSON Structure.
 
 - [Dropbox Structure](https://apis.io/json-structure/dropbox/dropbox-structure/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Dropbox Context](https://apis.io/jsonld/dropbox/dropbox-context/)
 
 #### Vocabulary (1)
 
@@ -222,11 +245,43 @@ Postman and Open Collection request collections.
 - [Dropbox API Reference Account Team > Team_folder API](https://apis.io/collections/dropbox/open-dropbox-team-team-folder-api/)
 - …and 3 more published on APIs.io
 
-#### Governance rules (1)
+#### Overlays (30)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Dropbox Account Api Phrasing Overlay](https://apis.io/overlays/dropbox/dropbox-account-api-phrasing-overlay/)
+- [Dropbox Apiapp Api Phrasing Overlay](https://apis.io/overlays/dropbox/dropbox-apiapp-api-phrasing-overlay/)
+- [Dropbox Auth Api Phrasing Overlay](https://apis.io/overlays/dropbox/dropbox-auth-api-phrasing-overlay/)
+- [Dropbox Bulksendjob Api Phrasing Overlay](https://apis.io/overlays/dropbox/dropbox-bulksendjob-api-phrasing-overlay/)
+- [Dropbox Check Api Phrasing Overlay](https://apis.io/overlays/dropbox/dropbox-check-api-phrasing-overlay/)
+- [Dropbox Contacts Api Phrasing Overlay](https://apis.io/overlays/dropbox/dropbox-contacts-api-phrasing-overlay/)
+- [Dropbox Document Api Phrasing Overlay](https://apis.io/overlays/dropbox/dropbox-document-api-phrasing-overlay/)
+- [Dropbox Embedded Api Phrasing Overlay](https://apis.io/overlays/dropbox/dropbox-embedded-api-phrasing-overlay/)
+- [Dropbox Fax Api Phrasing Overlay](https://apis.io/overlays/dropbox/dropbox-fax-api-phrasing-overlay/)
+- [Dropbox Faxline Api Phrasing Overlay](https://apis.io/overlays/dropbox/dropbox-faxline-api-phrasing-overlay/)
+- [Dropbox File Properties Api Phrasing Overlay](https://apis.io/overlays/dropbox/dropbox-file-properties-api-phrasing-overlay/)
+- [Dropbox File Requests Api Phrasing Overlay](https://apis.io/overlays/dropbox/dropbox-file-requests-api-phrasing-overlay/)
+- [Dropbox Files Api Phrasing Overlay](https://apis.io/overlays/dropbox/dropbox-files-api-phrasing-overlay/)
+- [Dropbox Report Api Phrasing Overlay](https://apis.io/overlays/dropbox/dropbox-report-api-phrasing-overlay/)
+- [Dropbox Sharing Api Phrasing Overlay](https://apis.io/overlays/dropbox/dropbox-sharing-api-phrasing-overlay/)
+- [Dropbox Signaturerequest Api Phrasing Overlay](https://apis.io/overlays/dropbox/dropbox-signaturerequest-api-phrasing-overlay/)
+- [Dropbox Team Api Phrasing Overlay](https://apis.io/overlays/dropbox/dropbox-team-api-phrasing-overlay/)
+- [Dropbox Team Devices Api Phrasing Overlay](https://apis.io/overlays/dropbox/dropbox-team-devices-api-phrasing-overlay/)
+- [Dropbox Team Groups Api Phrasing Overlay](https://apis.io/overlays/dropbox/dropbox-team-groups-api-phrasing-overlay/)
+- [Dropbox Team Legal Holds Api Phrasing Overlay](https://apis.io/overlays/dropbox/dropbox-team-legal-holds-api-phrasing-overlay/)
+- [Dropbox Team Linked Apps Api Phrasing Overlay](https://apis.io/overlays/dropbox/dropbox-team-linked-apps-api-phrasing-overlay/)
+- [Dropbox Team Log Api Phrasing Overlay](https://apis.io/overlays/dropbox/dropbox-team-log-api-phrasing-overlay/)
+- [Dropbox Team Member Space Limits Api Phrasing Overlay](https://apis.io/overlays/dropbox/dropbox-team-member-space-limits-api-phrasing-overlay/)
+- [Dropbox Team Members Api Phrasing Overlay](https://apis.io/overlays/dropbox/dropbox-team-members-api-phrasing-overlay/)
+- [Dropbox Team Namespaces Api Phrasing Overlay](https://apis.io/overlays/dropbox/dropbox-team-namespaces-api-phrasing-overlay/)
+- …and 5 more published on APIs.io
+
+#### Governance rules (2)
 
 Spectral rulesets for the provider's contracts.
 
 - [Dropbox — jsonschema rules](https://apis.io/rules/dropbox/dropbox-jsonschema-spectral-rules/)
+- [Dropbox API Rules](https://apis.io/rules/dropbox/dropbox-rules/)
 
 #### Security (3)
 
@@ -236,11 +291,18 @@ Authentication, trust centre, and vulnerability disclosure.
 - [Dropbox Domain Security](https://apis.io/security/dropbox/dropbox-domain-security/)
 - [Dropbox Trust Center](https://apis.io/security/dropbox/dropbox-trust-center/)
 
-#### Plans and pricing (1)
+#### OAuth scopes (1)
+
+The permissions the API asks for.
+
+- [Dropbox Scopes](https://apis.io/scopes/dropbox/dropbox-scopes/)
+
+#### Plans and pricing (2)
 
 Published plans, tiers and prices.
 
 - [Dropbox Plans Pricing](https://apis.io/plans/dropbox/dropbox-plans-pricing/)
+- [Dropbox Price Estimates](https://apis.io/plans/dropbox/dropbox-price-estimates/)
 
 #### Rate limits (1)
 
@@ -259,50 +321,63 @@ What the API costs to run, by operation.
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://www.dropbox.com/)
+- [Documentation](https://help.dropbox.com/)
+- [Getting started](https://dash.dropbox.com/resources/dash-chat-quick-start-guide)
+- [Pricing](https://www.dropbox.com/plans)
 - [Support](https://www.dropbox.com/developers/support)
 - [Changelog](https://github.com/dropbox/dropbox-api-spec/commits/main)
 - [Blog](https://blog.dropbox.com/)
+- [Security](https://help.dropbox.com/security)
+- [Compliance](https://trust.dropbox.com/)
+- [Terms of service](https://www.dropbox.com/terms)
+- [Privacy policy](https://www.dropbox.com/privacy)
+- [Status](https://status.dropbox.com/)
 
 ## API Evangelist rating
 
-**Kin Score 40.7** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 47.1** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 66.1 |
-| Contract quality | 51.7 |
+| Discoverability | 73.2 |
+| Contract quality | 57.8 |
 | Contract governance | 9.8 |
-| Operational transparency | 28.9 |
+| Operational transparency | 26.2 |
 | Developer ergonomics | 57.1 |
-| Access clarity | 26.3 |
+| Access clarity | 53.2 |
 
-**Agent readiness 40.4** — agent-ready (gated down from agent-native)
+**Agent readiness 57.5** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | yes |
 | Agentic Access | derived (partial credit) |
-| Reversibility Documented | documented (partial credit) |
+| Reversibility Documented | verified |
 | MCP Server | — |
-| Auth Clarity | bearer (partial credit) |
+| Auth Clarity | served (partial credit) |
 | Idempotency | — |
 | Error Semantics | verified |
 | OpenAPI Examples | verified |
 | Rate Limit Signal | verified |
-| Event Surface Described | yes |
+| Event Surface Described | verified |
 | Agent Skills | — |
 | Well Known Catalog | — |
 | Consent Identity | — |
 | Agent Card | — |
-| Dry Run Mode | — |
-| Delegated Identity | — |
+| Dry Run Mode | yes |
+| Delegated Identity | served (partial credit) |
 | Protected Resource Metadata | — |
-| Dynamic Client Registration | — |
+| Dynamic Client Registration | yes |
 | Agentic Commerce | — |
 | Pagination Ratio | na |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | served (partial credit) |
 
-**Regulatory alignment 16.7** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 10.8** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/dropbox/](https://apis.io/providers/dropbox/).
 
