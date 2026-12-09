@@ -72,27 +72,15 @@ Dropbox is a file hosting service operated by the American company Dropbox, Inc.
 
 Everything profiled for Dropbox is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/dropbox/](https://apis.io/providers/dropbox/)** — or go straight to one of the APIs or properties below.
 
-### APIs (43)
+### APIs (31)
 
 - [Dropbox Auth API](https://apis.io/apis/dropbox/dropbox-auth-api/) — The Auth API from Dropbox — 2 operation(s) for auth.
 - [Dropbox Check API](https://apis.io/apis/dropbox/dropbox-check-api/) — The Check API from Dropbox — 2 operation(s) for check.
 - [Dropbox Contacts API](https://apis.io/apis/dropbox/dropbox-contacts-api/) — The Contacts API from Dropbox — 2 operation(s) for contacts.
 - [Dropbox Embedded API](https://apis.io/apis/dropbox/dropbox-embedded-api/) — _md__OpenApi::TAG::EMBEDDED::DESCRIPTION
-- [Dropbox File_properties API](https://apis.io/apis/dropbox/dropbox-file-properties-api/) — This namespace contains helpers for property and template metadata endpoints. These endpoints enable you to tag arbitrary key/value data to Dropbox files.…
-- [Dropbox File_requests API](https://apis.io/apis/dropbox/dropbox-file-requests-api/) — This namespace contains endpoints and data types for file request operations.
 - [Dropbox Files API](https://apis.io/apis/dropbox/dropbox-files-api/) — This namespace contains endpoints and data types for basic file operations.
 - [Dropbox Report API](https://apis.io/apis/dropbox/dropbox-report-api/) — _md__OpenApi::TAG::REPORT::DESCRIPTION
 - [Dropbox Sharing API](https://apis.io/apis/dropbox/dropbox-sharing-api/) — This namespace contains endpoints and data types for creating and managing shared links and shared folders.
-- [Dropbox Team > Devices API](https://apis.io/apis/dropbox/dropbox-team-devices-api/) — The Team > Devices API from Dropbox — 4 operation(s) for team > devices.
-- [Dropbox Team > Groups API](https://apis.io/apis/dropbox/dropbox-team-groups-api/) — The Team > Groups API from Dropbox — 12 operation(s) for team > groups.
-- [Dropbox Team > Legal_holds API](https://apis.io/apis/dropbox/dropbox-team-legal-holds-api/) — The Team > Legal_holds API from Dropbox — 7 operation(s) for team > legal_holds.
-- [Dropbox Team > Linked_apps API](https://apis.io/apis/dropbox/dropbox-team-linked-apps-api/) — The Team > Linked_apps API from Dropbox — 4 operation(s) for team > linked_apps.
-- [Dropbox Team_log API](https://apis.io/apis/dropbox/dropbox-team-log-api/) — The Team_log API from Dropbox — 2 operation(s) for team_log.
-- [Dropbox Team > Member_space_limits API](https://apis.io/apis/dropbox/dropbox-team-member-space-limits-api/) — The Team > Member_space_limits API from Dropbox — 7 operation(s) for team > member_space_limits.
-- [Dropbox Team > Members API](https://apis.io/apis/dropbox/dropbox-team-members-api/) — The Team > Members API from Dropbox — 20 operation(s) for team > members.
-- [Dropbox Team > Namespaces API](https://apis.io/apis/dropbox/dropbox-team-namespaces-api/) — The Team > Namespaces API from Dropbox — 2 operation(s) for team > namespaces.
-- [Dropbox Team > Reports API](https://apis.io/apis/dropbox/dropbox-team-reports-api/) — The Team > Reports API from Dropbox — 4 operation(s) for team > reports.
-- [Dropbox Team > Team_folder API](https://apis.io/apis/dropbox/dropbox-team-team-folder-api/) — The Team > Team_folder API from Dropbox — 10 operation(s) for team > team_folder.
 - [Dropbox Template API](https://apis.io/apis/dropbox/dropbox-template-api/) — _md__OpenApi::TAG::TEMPLATE::DESCRIPTION
 - [Dropbox Users API](https://apis.io/apis/dropbox/dropbox-users-api/) — This namespace contains endpoints and data types for user management.
 - [Dropbox Callbacks and Events API](https://apis.io/apis/dropbox/dropbox-callbacks-and-events-api/) — The Callbacks and Events API from Dropbox — 0 operation(s) for callbacks and events.
@@ -134,7 +122,7 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Dropbox Agentic Access](https://apis.io/agentic-access/dropbox/dropbox-agentic-access/)
 
-#### JSON Schema (226)
+#### JSON Schema (286)
 
 The data models the API reads and writes.
 
@@ -163,7 +151,7 @@ The data models the API reads and writes.
 - [ApiAppResponse](https://apis.io/schemas/dropbox/dropbox-apiappresponse/)
 - [ApiAppResponseOAuth](https://apis.io/schemas/dropbox/dropbox-apiappresponseoauth/)
 - [ApiAppResponseOptions](https://apis.io/schemas/dropbox/dropbox-apiappresponseoptions/)
-- …and 201 more published on APIs.io
+- …and 261 more published on APIs.io
 
 #### JSON Structure (1)
 
